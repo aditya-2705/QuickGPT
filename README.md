@@ -199,10 +199,4 @@ git push origin feature/AmazingFeature
 
 ---
 
-# 📄 License
-
-Distributed under the MIT License.
-
----
-
 ##  Created by Aditya Dubile
